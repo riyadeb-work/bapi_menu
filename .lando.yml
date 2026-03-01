@@ -1,0 +1,4 @@
+name: bapimenu
+recipe: lamp
+config:
+  webroot: .

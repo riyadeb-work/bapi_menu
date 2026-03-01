@@ -1,0 +1,89 @@
+{
+  "details": [
+    {
+      "id": "y0rrn74ir",
+      "label": "Location",
+      "value": "Agarpara"
+    },
+    {
+      "id": "nmemtsocj",
+      "label": "Bride",
+      "value": "Riya"
+    },
+    {
+      "id": "ky5jxzmy1",
+      "label": "Groom",
+      "value": "Dipanjan"
+    },
+    {
+      "id": "76c63lcak",
+      "label": "Date",
+      "value": "23-01-2026"
+    }
+  ],
+  "categories": [
+    {
+      "id": "c1",
+      "name": "Starters",
+      "items": [
+        {
+          "id": "i1",
+          "name": "Crispy Spring Rolls",
+          "isVeg": true
+        },
+        {
+          "id": "i2",
+          "name": "Chicken Tikka Skewers",
+          "isVeg": false
+        },
+        {
+          "id": "i3",
+          "name": "Mushroom Bruschetta",
+          "isVeg": true
+        },
+        {
+          "id": "wycg5ug13",
+          "name": "Momo",
+          "isVeg": true
+        },
+        {
+          "id": "cpnhmftrd",
+          "name": "Chicken Momo",
+          "isVeg": false
+        }
+      ]
+    },
+    {
+      "id": "i7p9tfal0",
+      "name": "Main Course",
+      "items": [
+        {
+          "id": "8m79koygh",
+          "name": "Polao",
+          "isVeg": true
+        },
+        {
+          "id": "mgo1oiow3",
+          "name": "Biryani",
+          "isVeg": false
+        }
+      ]
+    },
+    {
+      "id": "jjcihluip",
+      "name": "Dessert",
+      "items": [
+        {
+          "id": "vtttwcxc8",
+          "name": "Ice Cream",
+          "isVeg": true
+        },
+        {
+          "id": "lat6v5wee",
+          "name": "Brownie",
+          "isVeg": true
+        }
+      ]
+    }
+  ]
+}
